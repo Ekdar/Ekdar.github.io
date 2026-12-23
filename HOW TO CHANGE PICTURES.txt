@@ -1,0 +1,15 @@
+TALKBOX FLOOR PICTURES
+
+Change a picture:  save your new one here with the same name, for example 5.png
+Add a picture:     use the next number. No gaps. Up to 20.png
+Delete a picture:  remove it, then rename the last picture to the empty number
+
+Then in GitHub Desktop:
+1. Type a few words in the Summary box, bottom left
+2. Press "Commit to main"
+3. Press "Push origin" at the top
+
+People see it after about 10 minutes. No need to upload the world again.
+
+Pictures: PNG, square looks best, 1024 x 1024 is ideal, never bigger than 2048 x 2048.
+Everything in this folder is public on the internet. Only use pictures you may share.
