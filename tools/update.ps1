@@ -39,6 +39,8 @@ foreach ($folder in 'Priority pictures', 'Normal pictures') {
 }
 if ($count -eq 0) { Remove-Item -LiteralPath $new -Recurse -Force; Write-Host 'No pictures found, so nothing was changed.'; exit 1 }
 [IO.File]::WriteAllText("$new\list.txt", "priority=$priority`ntotal=$count`n")
+# The credits page (ekdar.github.io/website/credits) lives in there too and has to stay
+if (Test-Path -LiteralPath "$site\credits") { Copy-Item -LiteralPath "$site\credits" -Destination "$new\credits" -Recurse }
 if (Test-Path -LiteralPath $site) { Remove-Item -LiteralPath $site -Recurse -Force }
 Rename-Item -LiteralPath $new 'website'
 Write-Host "Ready: $priority priority and $($count - $priority) normal pictures."
